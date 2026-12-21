@@ -1,0 +1,6 @@
+make.fun bounty "Text From Dad" (slug u-ikancesi-text-from-dad-3289d175), entry 3.
+Title: The Jacket Is Mine Now.
+Concept: a dad announces that the jacket his kid left behind years ago is now
+officially his, its pockets full of batteries, and that he looks fantastic in it.
+Deliverable: main.py writes one punchy dad-text line (1-160 characters) to
+$MAKEFUN_OUTPUT_DIR/entry.txt.
